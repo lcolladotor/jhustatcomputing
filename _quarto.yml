@@ -6,6 +6,7 @@ website:
   site-url: https://lcolladotor.github.io/jhustatcomputing
   description: "Course website for Statistical Computing (BSPH 140.776)"
   favicon: "icon_32.png"
+  google-analytics: "G-3CBVR6GQ07"
   navbar:
     right:
       - text: "Home"
@@ -35,6 +36,7 @@ format:
     theme: simplex
     toc: true
     css: styles.css
+    include-after-body: map_footer.html
 
 editor:
   render-on-save: true
