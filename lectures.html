@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b2e6eb825be4af1473c3afc44b015546.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a0b232896c00dc680f241cb1ec28df68.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -98,13 +99,16 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-3CBVR6GQ07"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-3CBVR6GQ07', { 'anonymize_ip': true});
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -139,19 +143,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="Statistical Computing (BSPH 140.776)" href="lectures.xml" data-external="1"></head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Statistical Computing (BSPH 140.776)</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -213,6 +216,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -224,7 +228,7 @@ window.Quarto = {
         
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(25)</span></div><div class="category" data-category="YmVzdCUyMHByYWN0aWNlcw==">best practices <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2F0ZWdvcmlhbCUyMHZhcmlhYmxlcw==">categorial variables <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y291cnNlLWFkbWlu">course-admin <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZGF0YSUyMHZpeg==">data viz <span class="quarto-category-count">(3)</span></div><div class="category" data-category="ZGF0ZXMlMjBhbmQlMjB0aW1lcw==">dates and times <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZGVidWdnaW5n">debugging <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZHBseXI=">dplyr <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZmFjdG9ycw==">factors <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZnVuY3Rpb25z">functions <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Z2dwbG90Mg==">ggplot2 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Z2l0">git <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R2l0SHVi">GitHub <span class="quarto-category-count">(1)</span></div><div class="category" data-category="aGVyZQ==">here <span class="quarto-category-count">(4)</span></div><div class="category" data-category="bW9kdWxlJTIwMQ==">module 1 <span class="quarto-category-count">(6)</span></div><div class="category" data-category="bW9kdWxlJTIwMg==">module 2 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="bW9kdWxlJTIwMw==">module 3 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="bW9kdWxlJTIwNA==">module 4 <span class="quarto-category-count">(6)</span></div><div class="category" data-category="bW9kdWxlJTIwNQ==">module 5 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="bW9kdWxlJTIwNg==">module 6 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cHJvZ3JhbW1pbmc=">programming <span class="quarto-category-count">(20)</span></div><div class="category" data-category="cHl0aG9u">python <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(16)</span></div><div class="category" data-category="UiUyME1hcmtkb3du">R Markdown <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cmVhZHI=">readr <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmVwcm9kdWNpYmlsaXR5">reproducibility <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UlN0dWRpbw==">RStudio <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2VudGltZW50JTIwYW5hbHlzaXM=">sentiment analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RyaW5ncyUyMGFuZCUyMHJlZ2V4">strings and regex <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGliYmxl">tibble <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGlkeXI=">tidyr <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGlkeXRleHQ=">tidytext <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGlkeXZlcnNl">tidyverse <span class="quarto-category-count">(8)</span></div><div class="category" data-category="dmVyc2lvbiUyMGNvbnRyb2w=">version control <span class="quarto-category-count">(1)</span></div><div class="category" data-category="d2VlayUyMDE=">week 1 <span class="quarto-category-count">(6)</span></div><div class="category" data-category="d2VlayUyMDI=">week 2 <span class="quarto-category-count">(4)</span></div><div class="category" data-category="d2VlayUyMDM=">week 3 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="d2VlayUyMDQ=">week 4 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="d2VlayUyMDU=">week 5 <span class="quarto-category-count">(3)</span></div><div class="category" data-category="d2VlayUyMDY=">week 6 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="d2VlayUyMDc=">week 7 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="d2VlayUyMDg=">week 8 <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -251,15 +255,15 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-lectures">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="Y291cnNlLWFkbWluJTJDbW9kdWxlJTIwMSUyQ3dlZWslMjAx" data-listing-file-modified-sort="1792718025214" data-listing-reading-time-sort="25" data-listing-word-count-sort="4814">
-<div class="thumbnail"><a href="./posts/01-welcome/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="Y291cnNlLWFkbWluJTJDbW9kdWxlJTIwMSUyQ3dlZWslMjAx" data-listing-file-modified-sort="1797428294489" data-listing-reading-time-sort="25" data-listing-word-count-sort="4814">
+<div class="thumbnail"><a href="./posts/01-welcome/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="videos/downloadRWindows.gif"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/01-welcome/index.html" class="no-external">01 - Welcome!</a>
+<a href="./posts/01-welcome/index.html" class="no-external-icon">01 - Welcome!</a>
 </h3>
 <div class="listing-categories">
 
@@ -270,27 +274,29 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('d2VlayUyMDE='); return false;">week 1</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/01-welcome/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/01-welcome/index.html" class="no-external-icon">
 <p>Overview course information for BSPH Biostatistics 140.776</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/01-welcome/index.html" class="no-external">
+<a href="./posts/01-welcome/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyQ3Byb2dyYW1taW5nJTJDUlN0dWRpbw==" data-listing-file-modified-sort="1792718025214" data-listing-reading-time-sort="19" data-listing-word-count-sort="3748">
-<div class="thumbnail"><a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyQ3Byb2dyYW1taW5nJTJDUlN0dWRpbw==" data-listing-file-modified-sort="1797428294490" data-listing-reading-time-sort="19" data-listing-word-count-sort="3748">
+<div class="thumbnail"><a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external-icon">
 
 <img loading="lazy" src="https://github.com/njtierney/rmd4sci/raw/master/figs/rstudio-screenshot.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external">02 - Introduction to R and RStudio!</a>
+<a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external-icon">02 - Introduction to R and RStudio!</a>
 </h3>
 <div class="listing-categories">
 
@@ -305,27 +311,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('UlN0dWRpbw=='); return false;">RStudio</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external-icon">
 <p>Let’s dig into the R programming language and the RStudio integrated developer environment</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external">
+<a href="./posts/02-introduction-to-r-and-rstudio/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDcHJvZ3JhbW1pbmclMkN2ZXJzaW9uJTIwY29udHJvbCUyQ2dpdCUyQ0dpdEh1Yg==" data-listing-file-modified-sort="1792718025214" data-listing-reading-time-sort="7" data-listing-word-count-sort="1333">
-<div class="thumbnail"><a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDcHJvZ3JhbW1pbmclMkN2ZXJzaW9uJTIwY29udHJvbCUyQ2dpdCUyQ0dpdEh1Yg==" data-listing-file-modified-sort="1797428294490" data-listing-reading-time-sort="7" data-listing-word-count-sort="1333">
+<div class="thumbnail"><a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./images/happygitwithr.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external">03 - Introduction to git/GitHub</a>
+<a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external-icon">03 - Introduction to git/GitHub</a>
 </h3>
 <div class="listing-categories">
 
@@ -342,27 +350,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('R2l0SHVi'); return false;">GitHub</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external-icon">
 <p>Version control is a game changer; or how I learned to love git/GitHub</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external">
+<a href="./posts/03-introduction-to-gitgithub/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyQ3JlcHJvZHVjaWJpbGl0eQ==" data-listing-file-modified-sort="1792718025215" data-listing-reading-time-sort="17" data-listing-word-count-sort="3312">
-<div class="thumbnail"><a href="./posts/04-reproducible-research/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyQ3JlcHJvZHVjaWJpbGl0eQ==" data-listing-file-modified-sort="1797428294490" data-listing-reading-time-sort="17" data-listing-word-count-sort="3312">
+<div class="thumbnail"><a href="./posts/04-reproducible-research/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/dspipeline.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/04-reproducible-research/index.html" class="no-external">04 - Reproducible Research</a>
+<a href="./posts/04-reproducible-research/index.html" class="no-external-icon">04 - Reproducible Research</a>
 </h3>
 <div class="listing-categories">
 
@@ -375,27 +385,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('cmVwcm9kdWNpYmlsaXR5'); return false;">reproducibility</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/04-reproducible-research/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/04-reproducible-research/index.html" class="no-external-icon">
 <p>Introduction to reproducible research covering some basic concepts and ideas that are related to reproducible reporting</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/04-reproducible-research/index.html" class="no-external">
+<a href="./posts/04-reproducible-research/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyME1hcmtkb3duJTJDcHJvZ3JhbW1pbmc=" data-listing-file-modified-sort="1792718025215" data-listing-reading-time-sort="22" data-listing-word-count-sort="4366">
-<div class="thumbnail"><a href="./posts/05-literate-programming/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyME1hcmtkb3duJTJDcHJvZ3JhbW1pbmc=" data-listing-file-modified-sort="1797428294490" data-listing-reading-time-sort="22" data-listing-word-count-sort="4366">
+<div class="thumbnail"><a href="./posts/05-literate-programming/index.html" class="no-external-icon">
 
 <img loading="lazy" src="https://github.com/allisonhorst/stats-illustrations/raw/main/rstats-artwork/rmarkdown_rockstar.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/05-literate-programming/index.html" class="no-external">05 - Literate Statistical Programming</a>
+<a href="./posts/05-literate-programming/index.html" class="no-external-icon">05 - Literate Statistical Programming</a>
 </h3>
 <div class="listing-categories">
 
@@ -408,27 +420,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/05-literate-programming/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/05-literate-programming/index.html" class="no-external-icon">
 <p>Introduction to literate statistical programming tools including R Markdown</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/05-literate-programming/index.html" class="no-external">
+<a href="./posts/05-literate-programming/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyME1hcmtkb3duJTJDcHJvZ3JhbW1pbmc=" data-listing-file-modified-sort="1792718025215" data-listing-reading-time-sort="8" data-listing-word-count-sort="1435">
-<div class="thumbnail"><a href="./posts/06-reference-management/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="bW9kdWxlJTIwMSUyQ3dlZWslMjAxJTJDUiUyME1hcmtkb3duJTJDcHJvZ3JhbW1pbmc=" data-listing-file-modified-sort="1797428294490" data-listing-reading-time-sort="8" data-listing-word-count-sort="1435">
+<div class="thumbnail"><a href="./posts/06-reference-management/index.html" class="no-external-icon">
 
 <img loading="lazy" src="https://www.bibtex.com/img/bibtex-format-700x402.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/06-reference-management/index.html" class="no-external">06 - Reference management</a>
+<a href="./posts/06-reference-management/index.html" class="no-external-icon">06 - Reference management</a>
 </h3>
 <div class="listing-categories">
 
@@ -441,27 +455,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/06-reference-management/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/06-reference-management/index.html" class="no-external-icon">
 <p>How to use citations and incorporate references from a bibliography in R Markdown.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/06-reference-management/index.html" class="no-external">
+<a href="./posts/06-reference-management/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDcmVhZHIlMkNoZXJlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1792718025215" data-listing-reading-time-sort="20" data-listing-word-count-sort="3941">
-<div class="thumbnail"><a href="./posts/07-reading-and-writing-data/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDcmVhZHIlMkNoZXJlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1797428294491" data-listing-reading-time-sort="20" data-listing-word-count-sort="3941">
+<div class="thumbnail"><a href="./posts/07-reading-and-writing-data/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/07-reading-and-writing-data/index.html" class="no-external">07 - Reading and Writing data</a>
+<a href="./posts/07-reading-and-writing-data/index.html" class="no-external-icon">07 - Reading and Writing data</a>
 </h3>
 <div class="listing-categories">
 
@@ -480,27 +496,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('dGlkeXZlcnNl'); return false;">tidyverse</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/07-reading-and-writing-data/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/07-reading-and-writing-data/index.html" class="no-external-icon">
 <p>How to get data in and out of R using relative paths</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/07-reading-and-writing-data/index.html" class="no-external">
+<a href="./posts/07-reading-and-writing-data/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDZHBseXIlMkNoZXJlJTJDdGliYmxlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1792718025216" data-listing-reading-time-sort="22" data-listing-word-count-sort="4277">
-<div class="thumbnail"><a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDZHBseXIlMkNoZXJlJTJDdGliYmxlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1797428294491" data-listing-reading-time-sort="22" data-listing-word-count-sort="4277">
+<div class="thumbnail"><a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external">08 - Managing data frames with the Tidyverse</a>
+<a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external-icon">08 - Managing data frames with the Tidyverse</a>
 </h3>
 <div class="listing-categories">
 
@@ -521,27 +539,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('dGlkeXZlcnNl'); return false;">tidyverse</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external-icon">
 <p>An introduction to data frames in R and the managing them with the dplyr R package</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external">
+<a href="./posts/08-managing-data-frames-with-tidyverse/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDdGlkeXIlMkNoZXJlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1792718025216" data-listing-reading-time-sort="9" data-listing-word-count-sort="1670">
-<div class="thumbnail"><a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDdGlkeXIlMkNoZXJlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1797428294491" data-listing-reading-time-sort="9" data-listing-word-count-sort="1670">
+<div class="thumbnail"><a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external">09 - Tidy data and the Tidyverse</a>
+<a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external-icon">09 - Tidy data and the Tidyverse</a>
 </h3>
 <div class="listing-categories">
 
@@ -560,27 +580,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('dGlkeXZlcnNl'); return false;">tidyverse</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external-icon">
 <p>Introduction to tidy data and how to convert between wide and long data with the tidyr R package</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external">
+<a href="./posts/09-tidy-data-and-the-tidyverse/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDZHBseXIlMkNoZXJlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1792718025216" data-listing-reading-time-sort="8" data-listing-word-count-sort="1588">
-<div class="thumbnail"><a href="./posts/10-joining-data-in-r/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="bW9kdWxlJTIwMiUyQ3dlZWslMjAyJTJDUiUyQ3Byb2dyYW1taW5nJTJDZHBseXIlMkNoZXJlJTJDdGlkeXZlcnNl" data-listing-file-modified-sort="1797428294491" data-listing-reading-time-sort="8" data-listing-word-count-sort="1588">
+<div class="thumbnail"><a href="./posts/10-joining-data-in-r/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/10-joining-data-in-r/index.html" class="no-external">10 - Joining data in R</a>
+<a href="./posts/10-joining-data-in-r/index.html" class="no-external-icon">10 - Joining data in R</a>
 </h3>
 <div class="listing-categories">
 
@@ -599,27 +621,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('dGlkeXZlcnNl'); return false;">tidyverse</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/10-joining-data-in-r/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/10-joining-data-in-r/index.html" class="no-external-icon">
 <p>Introduction to relational data and join functions in the dplyr R package</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/10-joining-data-in-r/index.html" class="no-external">
+<a href="./posts/10-joining-data-in-r/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="bW9kdWxlJTIwMyUyQ3dlZWslMjAzJTJDUiUyQ3Byb2dyYW1taW5nJTJDZ2dwbG90MiUyQ2RhdGElMjB2aXo=" data-listing-file-modified-sort="1792718025216" data-listing-reading-time-sort="7" data-listing-word-count-sort="1344">
-<div class="thumbnail"><a href="./posts/11-plotting-systems/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="bW9kdWxlJTIwMyUyQ3dlZWslMjAzJTJDUiUyQ3Byb2dyYW1taW5nJTJDZ2dwbG90MiUyQ2RhdGElMjB2aXo=" data-listing-file-modified-sort="1797428294491" data-listing-reading-time-sort="7" data-listing-word-count-sort="1344">
+<div class="thumbnail"><a href="./posts/11-plotting-systems/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/11-plotting-systems/index_files/figure-html/unnamed-chunk-1-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/11-plotting-systems/index.html" class="no-external">11 - Plotting Systems</a>
+<a href="./posts/11-plotting-systems/index.html" class="no-external-icon">11 - Plotting Systems</a>
 </h3>
 <div class="listing-categories">
 
@@ -636,27 +660,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZGF0YSUyMHZpeg=='); return false;">data viz</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/11-plotting-systems/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/11-plotting-systems/index.html" class="no-external-icon">
 <p>Overview of three plotting systems in R</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/11-plotting-systems/index.html" class="no-external">
+<a href="./posts/11-plotting-systems/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="bW9kdWxlJTIwMyUyQ3dlZWslMjAzJTJDUiUyQ3Byb2dyYW1taW5nJTJDZ2dwbG90MiUyQ2RhdGElMjB2aXo=" data-listing-file-modified-sort="1792718025216" data-listing-reading-time-sort="18" data-listing-word-count-sort="3567">
-<div class="thumbnail"><a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="bW9kdWxlJTIwMyUyQ3dlZWslMjAzJTJDUiUyQ3Byb2dyYW1taW5nJTJDZ2dwbG90MiUyQ2RhdGElMjB2aXo=" data-listing-file-modified-sort="1797428294492" data-listing-reading-time-sort="18" data-listing-word-count-sort="3567">
+<div class="thumbnail"><a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/12-ggplot2-plotting-system-part-1/index_files/figure-html/unnamed-chunk-1-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external">12 - The ggplot2 plotting system: qplot()</a>
+<a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external-icon">12 - The ggplot2 plotting system: qplot()</a>
 </h3>
 <div class="listing-categories">
 
@@ -673,27 +699,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZGF0YSUyMHZpeg=='); return false;">data viz</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external-icon">
 <p>An overview of the ggplot2 plotting system in R with qplot()</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external">
+<a href="./posts/12-ggplot2-plotting-system-part-1/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="bW9kdWxlJTIwMyUyQ3dlZWslMjAzJTJDUiUyQ3Byb2dyYW1taW5nJTJDZ2dwbG90MiUyQ2RhdGElMjB2aXo=" data-listing-file-modified-sort="1792718025216" data-listing-reading-time-sort="20" data-listing-word-count-sort="3878">
-<div class="thumbnail"><a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="bW9kdWxlJTIwMyUyQ3dlZWslMjAzJTJDUiUyQ3Byb2dyYW1taW5nJTJDZ2dwbG90MiUyQ2RhdGElMjB2aXo=" data-listing-file-modified-sort="1797428294492" data-listing-reading-time-sort="20" data-listing-word-count-sort="3878">
+<div class="thumbnail"><a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/13-ggplot2-plotting-system-part-2/index_files/figure-html/unnamed-chunk-3-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external">13 - The ggplot2 plotting system: ggplot()</a>
+<a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external-icon">13 - The ggplot2 plotting system: ggplot()</a>
 </h3>
 <div class="listing-categories">
 
@@ -710,27 +738,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZGF0YSUyMHZpeg=='); return false;">data viz</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external-icon">
 <p>An overview of the ggplot2 plotting system in R with ggplot()</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external">
+<a href="./posts/13-ggplot2-plotting-system-part-2/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA0JTJDUiUyQ3Byb2dyYW1taW5n" data-listing-file-modified-sort="1792718025217" data-listing-reading-time-sort="18" data-listing-word-count-sort="3466">
-<div class="thumbnail"><a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA0JTJDUiUyQ3Byb2dyYW1taW5n" data-listing-file-modified-sort="1797428294492" data-listing-reading-time-sort="18" data-listing-word-count-sort="3466">
+<div class="thumbnail"><a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="https://d33wubrfki0l68.cloudfront.net/1d1b4e1cf0dc5f6e80f621b0225354b0addb9578/6ee1c/diagrams/data-structures-overview.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external">14 - R Nuts and Bolts</a>
+<a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external-icon">14 - R Nuts and Bolts</a>
 </h3>
 <div class="listing-categories">
 
@@ -743,27 +773,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external-icon">
 <p>Introduction to data types and objects in R</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external">
+<a href="./posts/14-r-nuts-and-bolts/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA0JTJDUiUyQ3Byb2dyYW1taW5n" data-listing-file-modified-sort="1792718025217" data-listing-reading-time-sort="11" data-listing-word-count-sort="2139">
-<div class="thumbnail"><a href="./posts/15-control-structures/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA0JTJDUiUyQ3Byb2dyYW1taW5n" data-listing-file-modified-sort="1797428294492" data-listing-reading-time-sort="11" data-listing-word-count-sort="2139">
+<div class="thumbnail"><a href="./posts/15-control-structures/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/15-control-structures/index.html" class="no-external">15 - Control Structures</a>
+<a href="./posts/15-control-structures/index.html" class="no-external-icon">15 - Control Structures</a>
 </h3>
 <div class="listing-categories">
 
@@ -776,27 +808,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/15-control-structures/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/15-control-structures/index.html" class="no-external-icon">
 <p>Introduction to control the flow of execution of a series of R expressions</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/15-control-structures/index.html" class="no-external">
+<a href="./posts/15-control-structures/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA0JTJDUiUyQ3Byb2dyYW1taW5nJTJDZnVuY3Rpb25z" data-listing-file-modified-sort="1792718025217" data-listing-reading-time-sort="18" data-listing-word-count-sort="3496">
-<div class="thumbnail"><a href="./posts/16-functions/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="15" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA0JTJDUiUyQ3Byb2dyYW1taW5nJTJDZnVuY3Rpb25z" data-listing-file-modified-sort="1797428294492" data-listing-reading-time-sort="18" data-listing-word-count-sort="3496">
+<div class="thumbnail"><a href="./posts/16-functions/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/16-functions/index.html" class="no-external">16 - Functions</a>
+<a href="./posts/16-functions/index.html" class="no-external-icon">16 - Functions</a>
 </h3>
 <div class="listing-categories">
 
@@ -811,27 +845,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZnVuY3Rpb25z'); return false;">functions</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/16-functions/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/16-functions/index.html" class="no-external-icon">
 <p>Introduction to writing functions in R</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/16-functions/index.html" class="no-external">
+<a href="./posts/16-functions/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="16" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA1JTJDUiUyQ3Byb2dyYW1taW5nJTJDZnVuY3Rpb25z" data-listing-file-modified-sort="1792718025217" data-listing-reading-time-sort="22" data-listing-word-count-sort="4334">
-<div class="thumbnail"><a href="./posts/17-loop-functions/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="16" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA1JTJDUiUyQ3Byb2dyYW1taW5nJTJDZnVuY3Rpb25z" data-listing-file-modified-sort="1797428294492" data-listing-reading-time-sort="22" data-listing-word-count-sort="4334">
+<div class="thumbnail"><a href="./posts/17-loop-functions/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/17-loop-functions/index.html" class="no-external">17 - Vectorization and loop functionals</a>
+<a href="./posts/17-loop-functions/index.html" class="no-external-icon">17 - Vectorization and loop functionals</a>
 </h3>
 <div class="listing-categories">
 
@@ -846,27 +882,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZnVuY3Rpb25z'); return false;">functions</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/17-loop-functions/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/17-loop-functions/index.html" class="no-external-icon">
 <p>Introduction to vectorization and loop functionals</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/17-loop-functions/index.html" class="no-external">
+<a href="./posts/17-loop-functions/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="17" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA1JTJDcHJvZ3JhbW1pbmclMkNkZWJ1Z2dpbmc=" data-listing-file-modified-sort="1792718025218" data-listing-reading-time-sort="23" data-listing-word-count-sort="4424">
-<div class="thumbnail"><a href="./posts/18-debugging-r-code/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="17" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA1JTJDcHJvZ3JhbW1pbmclMkNkZWJ1Z2dpbmc=" data-listing-file-modified-sort="1797428294493" data-listing-reading-time-sort="23" data-listing-word-count-sort="4424">
+<div class="thumbnail"><a href="./posts/18-debugging-r-code/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/18-debugging-r-code/index.html" class="no-external">18 - Debugging R Code</a>
+<a href="./posts/18-debugging-r-code/index.html" class="no-external-icon">18 - Debugging R Code</a>
 </h3>
 <div class="listing-categories">
 
@@ -879,27 +917,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZGVidWdnaW5n'); return false;">debugging</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/18-debugging-r-code/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/18-debugging-r-code/index.html" class="no-external-icon">
 <p>Help! What’s wrong with my code???</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/18-debugging-r-code/index.html" class="no-external">
+<a href="./posts/18-debugging-r-code/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="18" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA1JTJDcHJvZ3JhbW1pbmclMkNkZWJ1Z2dpbmc=" data-listing-file-modified-sort="1792718025218" data-listing-reading-time-sort="12" data-listing-word-count-sort="2295">
-<div class="thumbnail"><a href="./posts/19-error-handling-and-generation/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="18" data-categories="bW9kdWxlJTIwNCUyQ3dlZWslMjA1JTJDcHJvZ3JhbW1pbmclMkNkZWJ1Z2dpbmc=" data-listing-file-modified-sort="1797428294493" data-listing-reading-time-sort="12" data-listing-word-count-sort="2295">
+<div class="thumbnail"><a href="./posts/19-error-handling-and-generation/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/19-error-handling-and-generation/index.html" class="no-external">19 - Error Handling and Generation</a>
+<a href="./posts/19-error-handling-and-generation/index.html" class="no-external-icon">19 - Error Handling and Generation</a>
 </h3>
 <div class="listing-categories">
 
@@ -912,27 +952,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZGVidWdnaW5n'); return false;">debugging</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/19-error-handling-and-generation/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/19-error-handling-and-generation/index.html" class="no-external-icon">
 <p>Implement exception handling routines in R functions</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/19-error-handling-and-generation/index.html" class="no-external">
+<a href="./posts/19-error-handling-and-generation/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="19" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA2JTJDdGlkeXZlcnNlJTJDUiUyQ3Byb2dyYW1taW5nJTJDZGF0ZXMlMjBhbmQlMjB0aW1lcw==" data-listing-file-modified-sort="1792718025218" data-listing-reading-time-sort="12" data-listing-word-count-sort="2325">
-<div class="thumbnail"><a href="./posts/20-working-with-dates-and-times/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="19" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA2JTJDdGlkeXZlcnNlJTJDUiUyQ3Byb2dyYW1taW5nJTJDZGF0ZXMlMjBhbmQlMjB0aW1lcw==" data-listing-file-modified-sort="1797428294493" data-listing-reading-time-sort="12" data-listing-word-count-sort="2325">
+<div class="thumbnail"><a href="./posts/20-working-with-dates-and-times/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/20-working-with-dates-and-times/index_files/figure-html/unnamed-chunk-37-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/20-working-with-dates-and-times/index.html" class="no-external">20 - Working with dates and times</a>
+<a href="./posts/20-working-with-dates-and-times/index.html" class="no-external-icon">20 - Working with dates and times</a>
 </h3>
 <div class="listing-categories">
 
@@ -949,27 +991,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('ZGF0ZXMlMjBhbmQlMjB0aW1lcw=='); return false;">dates and times</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/20-working-with-dates-and-times/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/20-working-with-dates-and-times/index.html" class="no-external-icon">
 <p>Introduction to lubridate for dates and times in R</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/20-working-with-dates-and-times/index.html" class="no-external">
+<a href="./posts/20-working-with-dates-and-times/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="20" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA2JTJDdGlkeXZlcnNlJTJDUiUyQ3Byb2dyYW1taW5nJTJDc3RyaW5ncyUyMGFuZCUyMHJlZ2V4" data-listing-file-modified-sort="1792718025218" data-listing-reading-time-sort="16" data-listing-word-count-sort="3010">
-<div class="thumbnail"><a href="./posts/21-regular-expressions/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="20" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA2JTJDdGlkeXZlcnNlJTJDUiUyQ3Byb2dyYW1taW5nJTJDc3RyaW5ncyUyMGFuZCUyMHJlZ2V4" data-listing-file-modified-sort="1797428294493" data-listing-reading-time-sort="16" data-listing-word-count-sort="3010">
+<div class="thumbnail"><a href="./posts/21-regular-expressions/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="https://raw.githubusercontent.com/rstudio/cheatsheets/master/pngs/thumbnails/strings-cheatsheet-thumbs.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/21-regular-expressions/index.html" class="no-external">21 - Regular expressions</a>
+<a href="./posts/21-regular-expressions/index.html" class="no-external-icon">21 - Regular expressions</a>
 </h3>
 <div class="listing-categories">
 
@@ -986,27 +1030,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('c3RyaW5ncyUyMGFuZCUyMHJlZ2V4'); return false;">strings and regex</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/21-regular-expressions/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/21-regular-expressions/index.html" class="no-external-icon">
 <p>Introduction to working with character strings and regular expressions in R</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/21-regular-expressions/index.html" class="no-external">
+<a href="./posts/21-regular-expressions/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="21" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA3JTJDdGlkeXZlcnNlJTJDZmFjdG9ycyUyQ2NhdGVnb3JpYWwlMjB2YXJpYWJsZXM=" data-listing-file-modified-sort="1792718025218" data-listing-reading-time-sort="18" data-listing-word-count-sort="3523">
-<div class="thumbnail"><a href="./posts/22-working-with-factors/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="21" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA3JTJDdGlkeXZlcnNlJTJDZmFjdG9ycyUyQ2NhdGVnb3JpYWwlMjB2YXJpYWJsZXM=" data-listing-file-modified-sort="1797428294493" data-listing-reading-time-sort="18" data-listing-word-count-sort="3523">
+<div class="thumbnail"><a href="./posts/22-working-with-factors/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/22-working-with-factors/index_files/figure-html/unnamed-chunk-21-1.png" alt="A bar chart showing the distribution of race. There are ~2000 records with race "Other", 3000 with race "Black", and other 15,000 with race "White"."  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/22-working-with-factors/index.html" class="no-external">22 - Factors</a>
+<a href="./posts/22-working-with-factors/index.html" class="no-external-icon">22 - Factors</a>
 </h3>
 <div class="listing-categories">
 
@@ -1021,27 +1067,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('Y2F0ZWdvcmlhbCUyMHZhcmlhYmxlcw=='); return false;">categorial variables</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/22-working-with-factors/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/22-working-with-factors/index.html" class="no-external-icon">
 <p>An introduction to working categorial variables using factors in R</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/22-working-with-factors/index.html" class="no-external">
+<a href="./posts/22-working-with-factors/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="22" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA3JTJDdGlkeXZlcnNlJTJDdGlkeXRleHQlMkNzZW50aW1lbnQlMjBhbmFseXNpcw==" data-listing-file-modified-sort="1792718025219" data-listing-reading-time-sort="23" data-listing-word-count-sort="4478">
-<div class="thumbnail"><a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="22" data-categories="bW9kdWxlJTIwNSUyQ3dlZWslMjA3JTJDdGlkeXZlcnNlJTJDdGlkeXRleHQlMkNzZW50aW1lbnQlMjBhbmFseXNpcw==" data-listing-file-modified-sort="1797428294493" data-listing-reading-time-sort="23" data-listing-word-count-sort="4478">
+<div class="thumbnail"><a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/peng_preface.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external">23 - Tidytext and sentiment analysis</a>
+<a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external-icon">23 - Tidytext and sentiment analysis</a>
 </h3>
 <div class="listing-categories">
 
@@ -1056,27 +1104,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('c2VudGltZW50JTIwYW5hbHlzaXM='); return false;">sentiment analysis</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external-icon">
 <p>Introduction to tidytext and sentiment analysis</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external">
+<a href="./posts/23-working-with-text-sentiment-analysis/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="23" data-categories="bW9kdWxlJTIwNiUyQ3dlZWslMjA4JTJDYmVzdCUyMHByYWN0aWNlcw==" data-listing-file-modified-sort="1792718025219" data-listing-reading-time-sort="32" data-listing-word-count-sort="6387">
-<div class="thumbnail"><a href="./posts/24-best-practices-data-analyses/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="23" data-categories="bW9kdWxlJTIwNiUyQ3dlZWslMjA4JTJDYmVzdCUyMHByYWN0aWNlcw==" data-listing-file-modified-sort="1797428294494" data-listing-reading-time-sort="32" data-listing-word-count-sort="6387">
+<div class="thumbnail"><a href="./posts/24-best-practices-data-analyses/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/lippman.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/24-best-practices-data-analyses/index.html" class="no-external">24 - Best practices for data analyses</a>
+<a href="./posts/24-best-practices-data-analyses/index.html" class="no-external-icon">24 - Best practices for data analyses</a>
 </h3>
 <div class="listing-categories">
 
@@ -1087,27 +1137,29 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('YmVzdCUyMHByYWN0aWNlcw=='); return false;">best practices</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/24-best-practices-data-analyses/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/24-best-practices-data-analyses/index.html" class="no-external-icon">
 <p>A noncomprehensive set of best practices for building data analyses</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/24-best-practices-data-analyses/index.html" class="no-external">
+<a href="./posts/24-best-practices-data-analyses/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="24" data-categories="d2VlayUyMDglMkNtb2R1bGUlMjA2JTJDcHl0aG9uJTJDUiUyQ3Byb2dyYW1taW5n" data-listing-file-modified-sort="1792718025219" data-listing-reading-time-sort="14" data-listing-word-count-sort="2696">
-<div class="thumbnail"><a href="./posts/25-python-for-r-users/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="24" data-categories="d2VlayUyMDglMkNtb2R1bGUlMjA2JTJDcHl0aG9uJTJDUiUyQ3Byb2dyYW1taW5n" data-listing-file-modified-sort="1797428294494" data-listing-reading-time-sort="14" data-listing-word-count-sort="2696">
+<div class="thumbnail"><a href="./posts/25-python-for-r-users/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="posts/25-python-for-r-users/index_files/figure-html/ggplot2-using-py,-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/25-python-for-r-users/index.html" class="no-external">25 - Python for R Users</a>
+<a href="./posts/25-python-for-r-users/index.html" class="no-external-icon">25 - Python for R Users</a>
 </h3>
 <div class="listing-categories">
 
@@ -1122,12 +1174,14 @@ Leonardo Collado Torres
 <div class="listing-category" onclick="window.quartoListingCategory('cHJvZ3JhbW1pbmc='); return false;">programming</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/25-python-for-r-users/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/25-python-for-r-users/index.html" class="no-external-icon">
 <p>Introduction to using Python in R and the reticulate package</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/25-python-for-r-users/index.html" class="no-external">
+<a href="./posts/25-python-for-r-users/index.html" class="no-external-icon">
 <div class="listing-author">
 Leonardo Collado Torres
 </div>
@@ -1137,6 +1191,11 @@ Leonardo Collado Torres
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->
+<!-- Google Analytics visitor map (Looker Studio report on the lcolladotor.github.io GA4 property). -->
+<div class="column-body" style="text-align:center;margin:2rem auto 1rem;width:100%;max-width:640px;">
+<p style="margin-bottom:0.5rem;">Where our visitors come from:</p>
+<iframe src="https://datastudio.google.com/embed/reporting/7a89c4c8-70f0-4be9-b96b-9ecf1b5f1ad0/page/U2eFG" title="Map of website visitors by country" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;border:0;" sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+</div>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -1215,7 +1274,8 @@ Leonardo Collado Torres
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1224,8 +1284,69 @@ Leonardo Collado Torres
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1239,6 +1360,7 @@ Leonardo Collado Torres
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1401,44 +1523,54 @@ Leonardo Collado Torres
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1536,6 +1668,9 @@ Leonardo Collado Torres
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
